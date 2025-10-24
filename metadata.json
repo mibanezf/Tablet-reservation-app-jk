@@ -1,0 +1,5 @@
+{
+  "name": "Tablet Reservation App",
+  "description": "A web application to book tablets based on a schedule. Users can select a tablet, choose a date and time slot, and make a reservation. Existing reservations can also be viewed and cancelled.",
+  "requestFramePermissions": []
+}
